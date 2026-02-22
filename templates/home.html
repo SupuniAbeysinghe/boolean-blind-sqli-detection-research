@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block title %}Phone Store - Home{% endblock %}
+
+{% block content %}
+  {% if session.get('username') %}
+    <div class="alert alert-success mb-4">
+      <h4 class="alert-heading mb-1">Welcome Admin</h4>
+      <p class="mb-0">
+        You are logged in as <strong>{{ session['username'] }}</strong>.
+      </p>
+    </div>
+  {% endif %}
+
+  <div class="row mb-4">
+    <div class="col-md-8">
+      <h1 class="mb-3">Phone Store</h1>
+      <p class="text-muted">Browse our collection of smartphones or search by name.</p>
+    </div>
+    <div class="col-md-4">
+      <form method="get" action="{{ url_for('home') }}" class="d-flex">
+        <input
+          type="text"
+          name="q"
+          class="form-control me-2"
+          placeholder="Search phones by name..."
+          value="{{ search_term or '' }}"
+        >
+        <button class="btn btn-primary" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+
+  {% if products %}
+    <div class="row">
+      {% for phone in products %}
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">{{ phone.name }}</h5>
+              <h6 class="card-subtitle mb-2 text-muted">${{ '%.2f' | format(phone.price) }}</h6>
+              <p class="card-text flex-grow-1">
+                {{ phone.description }}
+              </p>
+              <button class="btn btn-outline-secondary mt-2" disabled>View details</button>
+            </div>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="alert alert-info">
+      No phones found. Try a different search term or load sample data using <code>init_db.sql</code>.
+    </div>
+  {% endif %}
+{% endblock %}
+
+

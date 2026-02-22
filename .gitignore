@@ -1,0 +1,21 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Dataset raw captures
+*.mitm
+*.log
+
+# OS
+.DS_Store
+
+# Docker
+*.pid
+
+# IDE
+.vscode/
+.idea/
+
+# MySQL
+*.sql~

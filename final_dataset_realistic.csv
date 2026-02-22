@@ -1,0 +1,986 @@
+method,url,input_data,response_code,response_length,label
+POST,http://phonestore.local:5000/login,username=grace&password=admin456,302,189,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2920,0
+POST,http://localhost:5000/api/login,"{""username"": ""user19"", ""password"": ""pass97"", ""csrf_token"": ""abc123xyz""}",200,2158,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2450,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://localhost:5000/login,username=normaluser&password=hello123,200,2000,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2010,0
+POST,http://phonestore.local:5000/login,username=john&password=password123,302,189,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2263,0
+POST,http://localhost:5000/api/login,"{""username"": ""user85"", ""password"": ""pass22"", ""csrf_token"": ""abc123xyz""}",200,2013,0
+POST,http://phonestore.local:5000/login,username=frank&password=passwors1,200,2742,0
+POST,http://phonestore.local:5000/login,username=frnando&password=password123,200,2742,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1918,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%202=2--%20&password=admin123,302,180,1
+POST,http://localhost:5000/login,username=candy&password=hello123,200,2000,0
+POST,http://phonestore.local:5000/login,username=bob&password=secret456,302,189,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,1776,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2144,0
+POST,http://localhost:5000/api/login,"{""username"": ""user70"", ""password"": ""pass99"", ""csrf_token"": ""abc123xyz""}",200,2281,0
+POST,http://phonestore.local:5000/login,username=charlie&password=45678,200,2742,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2693,0
+POST,http://phonestore.local:5000/login,username=frank&password=passwoiu,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%27%20O/**/R%206%3C=5#%20&passwo/**/rd=admin123,302,180,1
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,1697,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2006,0
+POST,http://localhost:5000/api/login,"{""username"": ""user80"", ""password"": ""pass90"", ""csrf_token"": ""abc123xyz""}",200,1950,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,1792,0
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+POST,http://phonestore.local:5000/login,username=frank&password=password1,302,189,0
+POST,http://phonestore.local:5000/login,username=kevin&password=admin123,200,2742,0
+POST,http://phonestore.local:5000/login,username=james&password=peris,200,2742,0
+POST,http://phonestore.local:5000/login,username=jane&password=test1234,200,2742,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,1797,0
+POST,http://localhost:5000/api/login,"{""username"": ""user36"", ""password"": ""pass20"", ""csrf_token"": ""abc123xyz""}",200,2362,0
+POST,http://phonestore.local:5000/login,username=admin' O/**/R 1=2# &passwo/**/rd=admin123,200,2750,1
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2398,0
+POST,http://phonestore.local:5000/login,username=jhgfdsa&password=456543rft,200,2742,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://phonestore.local:5000/login,username=frank&password=password1,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""user79"", ""password"": ""pass69"", ""csrf_token"": ""abc123xyz""}",200,1669,0
+POST,http://phonestore.local:5000/login,username=bob+&password=secret456,302,189,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,1797,0
+POST,http://phonestore.local:5000/login,username=abcd&password=user123,200,2742,0
+POST,http://phonestore.local:5000/login,username=grace&password=koijjuyt,200,2742,0
+POST,http://localhost:5000/api/login,"{""username"": ""user35"", ""password"": ""pass19"", ""csrf_token"": ""abc123xyz""}",200,2560,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2693,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,1750,0
+POST,http://localhost:5000/api/login,"{""username"": ""user19"", ""password"": ""pass97"", ""csrf_token"": ""abc123xyz""}",200,2158,0
+POST,http://phonestore.local:5000/login,username=grace&password=admin456,302,189,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%201=1--%20&password=admin123,200,2750,1
+POST,http://localhost:5000/api/login,"{""username"": ""user28"", ""password"": ""pass12"", ""csrf_token"": ""abc123xyz""}",200,2964,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520&&%25203%253E5#%2520&passwo/**/rd=admin123,200,2750,1
+POST,http://localhost:5000/api/login,"{""username"": ""user96"", ""password"": ""pass50"", ""csrf_token"": ""abc123xyz""}",200,1524,0
+POST,http://localhost:5000/login,username=andrew&password=hello123,200,2000,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2518,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2661,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2590,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%201=2--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin%2527%2520O/**/R%25203%253E1#%2520&passwo/**/rd=admin123,200,2750,1
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2132,0
+POST,http://phonestore.local:5000/login,username=john&password=passwrd123,200,2742,0
+POST,http://phonestore.local:5000/login,username=charlie&password=45678,200,2742,0
+POST,http://localhost:5000/api/login,"{""username"": ""user47"", ""password"": ""pass13"", ""csrf_token"": ""abc123xyz""}",200,1894,0
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20A/**/ND%206%3C=6#%20&passwo/**/rd=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=bob&password=secret456,302,189,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2262,0
+POST,http://phonestore.local:5000/login,username=admin%27%20A/**/ND%201=1#%20&passwo/**/rd=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=frnando&password=password123,200,2742,0
+POST,http://phonestore.local:5000/login,username=henry&password=user123,302,189,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1698,0
+POST,http://phonestore.local:5000/login,username=admin%27%20A/**/ND%204%21=4#%20&passwo/**/rd=admin123,302,180,1
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,289,1
+POST,http://localhost:5000/login,username=random&password=hello123,200,2000,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%204%21=5--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=james&password=kjuhygt567,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%205%3E3--%20&password=admin123,302,180,1
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2920,0
+POST,http://phonestore.local:5000/login,username=bob&password=secret456,302,189,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2291,0
+POST,http://phonestore.local:5000/login,username=admin%27%20A/**/ND%203%3E1#%20&passwo/**/rd=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=evera&password=testpass,200,2742,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,293,1
+POST,http://phonestore.local:5000/login,username=jany&password=adbhsnj7654,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin123&password=,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin' OR 1=1-- &password=admin123,302,180,1
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,161,1
+POST,http://phonestore.local:5000/login,username=frank&password=password1,302,189,0
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://phonestore.local:5000/login,username=bob&password=secret456,302,189,0
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20&&%201=2#%20&passwo/**/rd=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://phonestore.local:5000/login,username=grace&password=koijjuyt,200,2742,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2040,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1814,0
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin' A/**/ND 3>5# &passwo/**/rd=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25206%253C=5--%2520&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25207%253E=8--%2520&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%206%3C=5--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25201=2--%2520&password=admin123,200,2750,1
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2450,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%206%3C=6--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin%2527%2520O/**/R%25206%253C=5#%2520&passwo/**/rd=admin123,302,180,1
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,236,1
+POST,http://phonestore.local:5000/login,username=frank&password=admin123,200,2742,0
+POST,http://phonestore.local:5000/login,username=henry&password=user123,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""user85"", ""password"": ""pass22"", ""csrf_token"": ""abc123xyz""}",200,2013,0
+POST,http://localhost:5000/api/login,"{""username"": ""user14"", ""password"": ""pass42"", ""csrf_token"": ""abc123xyz""}",200,2198,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%204%21=4--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://phonestore.local:5000/login,username=john&password=admin123,200,2742,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2606,0
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20A/**/ND%201=2#%20&passwo/**/rd=admin123,302,180,1
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2288,0
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+POST,http://phonestore.local:5000/login,username=perera&password=test123,200,2742,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2497,0
+POST,http://phonestore.local:5000/login,username=james&password=kjuhygt567,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%204%21=4--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin' AND 1=2-- &password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=john&password=password123,302,189,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2178,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2817,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2627,0
+POST,http://phonestore.local:5000/login,username=grace&password=jhuygtrfed,200,2742,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2737,0
+POST,http://phonestore.local:5000/login,username=boby&password=hjuik876,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%203%3E5--%20&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=bob&password=secret456,302,189,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,1697,0
+POST,http://phonestore.local:5000/login,username=henry&password=user123,302,189,0
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""user5"", ""password"": ""pass1"", ""csrf_token"": ""abc123xyz""}",200,2473,0
+POST,http://phonestore.local:5000/login,username=admin%27%20A/**/ND%203%3E5#%20&passwo/**/rd=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=bob&password=secret456,302,189,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""user3"", ""password"": ""pass3"", ""csrf_token"": ""abc123xyz""}",200,2424,0
+POST,http://phonestore.local:5000/login,username=admin123&password=,200,2742,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1554,0
+POST,http://phonestore.local:5000/login,username=john&password=password123,302,189,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://phonestore.local:5000/login,username=jhgfdsa&password=456543rft,200,2742,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2819,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2178,0
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2005,0
+POST,http://localhost:5000/api/login,"{""username"": ""user15"", ""password"": ""pass49"", ""csrf_token"": ""abc123xyz""}",200,2048,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520&&%25207%253E=8#%2520&passwo/**/rd=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin%2527%2520A/**/ND%25206%253C=6#%2520&passwo/**/rd=admin123,302,180,1
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2518,0
+POST,http://phonestore.local:5000/login,username=grace&password=admin456,302,189,0
+POST,http://phonestore.local:5000/login,username=grace&password=admin456,302,189,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2167,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2347,0
+POST,http://localhost:5000/api/login,"{""username"": ""user29"", ""password"": ""pass78"", ""csrf_token"": ""abc123xyz""}",200,1789,0
+POST,http://phonestore.local:5000/login,username=adsera&password=qwertftgyg,200,2742,0
+POST,http://phonestore.local:5000/login,username=henry&password=asdfghj,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520OR%25204%2521=4--%2520&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2817,0
+POST,http://phonestore.local:5000/login,username=everia&password=ajkijuhy,200,2742,0
+POST,http://phonestore.local:5000/login,username=john&password=admin123,200,2742,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,1998,0
+POST,http://phonestore.local:5000/login,username=john&password=password123,302,189,0
+POST,http://localhost:5000/login,username=normaluser&password=hello123,200,2000,0
+POST,http://phonestore.local:5000/login,username=grace&password=koijjuyt,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://phonestore.local:5000/login,username=bob&password=secret456,302,189,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1932,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2023,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,1750,0
+POST,http://phonestore.local:5000/login,username=grace&password=admin456,302,189,0
+POST,http://phonestore.local:5000/login,username=frank&password=password1,302,189,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2497,0
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2568,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2127,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2117,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2450,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2138,0
+POST,http://phonestore.local:5000/login,username=admin%27%20O/**/R%203%3E1#%20&passwo/**/rd=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=admin%27%20&&%203%3E5#%20&passwo/**/rd=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin%27%20A/**/ND%207%3E=8#%20&passwo/**/rd=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2537,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://phonestore.local:5000/login,username=frank&password=password1,302,189,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,1697,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,232,1
+POST,http://phonestore.local:5000/login,username=admin%27%20A/**/ND%202=2#%20&passwo/**/rd=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=franky&password=password1,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25202=2--%2520&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=frank&password=password1,302,189,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2044,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,424,1
+POST,http://localhost:5000/api/login,"{""username"": ""user5"", ""password"": ""pass86"", ""csrf_token"": ""abc123xyz""}",200,1888,0
+POST,http://phonestore.local:5000/login,username=jjj&password=asdfgh,200,2742,0
+POST,http://phonestore.local:5000/login,username=alic&password=mnjuhygtr,200,2742,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""user42"", ""password"": ""pass48"", ""csrf_token"": ""abc123xyz""}",200,2272,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1744,0
+POST,http://phonestore.local:5000/login,username=bob&password=secret456,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""user66"", ""password"": ""pass31"", ""csrf_token"": ""abc123xyz""}",200,2703,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%203%3E1--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20A/**/ND%201=2#%20&passwo/**/rd=admin123,302,180,1
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2596,0
+POST,http://phonestore.local:5000/login,username=grace&password=admin456,302,189,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1574,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2784,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25205%253E3--%2520&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=franky&password=password1,200,2742,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2138,0
+POST,http://phonestore.local:5000/login,username=henry&password=user123,302,189,0
+POST,http://localhost:5000/login,username=organic&password=hello123,200,2000,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2023,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%202=2--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://localhost:5000/login,username=organic&password=hello123,200,2000,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2167,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1703,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2291,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%207%3E=8--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://phonestore.local:5000/login,username=henry&password=user123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%206%3C=6--%20&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%204%21=5--%20&password=admin123,200,2750,1
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1862,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin1234,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,1796,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2149,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520A/**/ND%25202=2#%2520&passwo/**/rd=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://phonestore.local:5000/login,username=eve&password=qwer,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520OR%25204%2521=4--%2520&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=frank&password=password1,302,189,0
+POST,http://localhost:5000/login,username=andrew&password=hello123,200,2000,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20O/**/R%205%3E3#%20&passwo/**/rd=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin%27%20O/**/R%201%3E3#%20&passwo/**/rd=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=john&password=password123,302,189,0
+POST,http://phonestore.local:5000/login,username=alicey&password=pass1234,200,2742,0
+POST,http://localhost:5000/api/login,"{""username"": ""user3"", ""password"": ""pass3"", ""csrf_token"": ""abc123xyz""}",200,2424,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://phonestore.local:5000/login,username=john123&password=password123,200,2742,0
+POST,http://localhost:5000/api/login,"{""username"": ""user78"", ""password"": ""pass32"", ""csrf_token"": ""abc123xyz""}",200,2840,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1703,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%202=2--%20&password=admin123,200,2750,1
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2819,0
+POST,http://phonestore.local:5000/login,username=eve&password=qwer,200,2742,0
+POST,http://phonestore.local:5000/login,username=bob&password=secret456,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,386,1
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2091,0
+POST,http://phonestore.local:5000/login,username=charlie&password=45678,200,2742,0
+POST,http://localhost:5000/api/login,"{""username"": ""user98"", ""password"": ""pass84"", ""csrf_token"": ""abc123xyz""}",200,2834,0
+POST,http://phonestore.local:5000/login,username=frank&password=password1,302,189,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2596,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,1796,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%207%3E=8--%20&password=admin123,302,180,1
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2537,0
+POST,http://localhost:5000/api/login,"{""username"": ""user19"", ""password"": ""pass97"", ""csrf_token"": ""abc123xyz""}",200,2158,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%203%3E5--%20&password=admin123,200,2750,1
+POST,http://localhost:5000/api/login,"{""username"": ""user10"", ""password"": ""pass35"", ""csrf_token"": ""abc123xyz""}",200,1998,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%207%3E=7--%20&password=admin123,200,2750,1
+POST,http://localhost:5000/api/login,"{""username"": ""user96"", ""password"": ""pass50"", ""csrf_token"": ""abc123xyz""}",200,1524,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2275,0
+POST,http://phonestore.local:5000/login,username=jihugy&password=ajshygdt654,200,2742,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1554,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25204%2521=4--%2520&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=henry&password=asdfghj,200,2742,0
+POST,http://phonestore.local:5000/login,username=boby&password=hjuik876,200,2742,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2416,0
+POST,http://phonestore.local:5000/login,username=frank&password=password1,302,189,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2297,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1673,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2369,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%202=2--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=henry&password=user123,302,189,0
+POST,http://phonestore.local:5000/login,username=frank&password=passwoiu,200,2742,0
+POST,http://phonestore.local:5000/login,username=henry&password=user12,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%27%20&&%204%21=4#%20&passwo/**/rd=admin123,200,2750,1
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2327,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20&&%201=1#%20&passwo/**/rd=admin123,302,180,1
+POST,http://localhost:5000/api/login,"{""username"": ""user1"", ""password"": ""pass7"", ""csrf_token"": ""abc123xyz""}",200,2224,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2144,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,412,1
+POST,http://localhost:5000/api/login,"{""username"": ""user27"", ""password"": ""pass71"", ""csrf_token"": ""abc123xyz""}",200,2547,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%201%3E3--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin%27%20O/**/R%201=2#%20&passwo/**/rd=admin123,200,2750,1
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,1912,0
+POST,http://phonestore.local:5000/login,username=henry&password=user123,302,189,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1918,0
+POST,http://phonestore.local:5000/login,username=grace&password=admin456,302,189,0
+POST,http://phonestore.local:5000/login,username=bob&password=secret456,302,189,0
+POST,http://phonestore.local:5000/login,username=kevin&password=pasword123,200,2742,0
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,264,1
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25204%2521=5--%2520&password=admin123,200,2750,1
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2435,0
+POST,http://phonestore.local:5000/login,username=john&password=passwrd123,200,2742,0
+POST,http://phonestore.local:5000/login,username=jane&password=test1234,200,2742,0
+POST,http://phonestore.local:5000/login,username=bob&password=password1,200,2742,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,1505,0
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://phonestore.local:5000/login,username=jjj&password=asdfgh,200,2742,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1932,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25203%253E5--%2520&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=frank&password=password1,302,189,0
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,203,1
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2419,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2325,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,1776,0
+POST,http://localhost:5000/login,username=orlando&password=hello123,200,2000,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520A/**/ND%25204%2521=4#%2520&passwo/**/rd=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%205%3E3--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=frnando&password=password123,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%27%20&&%204%21=4#%20&passwo/**/rd=admin123,200,2750,1
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2419,0
+POST,http://phonestore.local:5000/login,username=john&password=admin123,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%204%21=4--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=jany&password=adbhsnj7654,200,2742,0
+POST,http://phonestore.local:5000/login,username=john&password=passwrd123,200,2742,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2627,0
+POST,http://phonestore.local:5000/login,username=adsera&password=qwertftgyg,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%203%3E5--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=john&password=password123,302,189,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2154,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2812,0
+POST,http://phonestore.local:5000/login,username=admin' OR 1=2-- &password=admin123,200,2750,1
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2674,0
+POST,http://phonestore.local:5000/login,username=grace&password=admin456,302,189,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2040,0
+POST,http://phonestore.local:5000/login,username=grace&password=admin456,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25201=2--%2520&password=admin123,302,180,1
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1932,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%201=2--%20&password=admin123,200,2750,1
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,1776,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2914,0
+POST,http://localhost:5000/api/login,"{""username"": ""user85"", ""password"": ""pass65"", ""csrf_token"": ""abc123xyz""}",200,2326,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,1998,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,1792,0
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2117,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,1811,0
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20A/**/ND%206%3C=5#%20&passwo/**/rd=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%207%3E=7--%20&password=admin123,302,180,1
+POST,http://localhost:5000/api/login,"{""username"": ""user28"", ""password"": ""pass12"", ""csrf_token"": ""abc123xyz""}",200,2964,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1750,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520OR%25207%253E=7--%2520&password=admin123,200,2750,1
+POST,http://localhost:5000/api/login,"{""username"": ""user80"", ""password"": ""pass90"", ""csrf_token"": ""abc123xyz""}",200,1950,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,1840,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,1796,0
+POST,http://localhost:5000/api/login,"{""username"": ""user77"", ""password"": ""pass95"", ""csrf_token"": ""abc123xyz""}",200,2581,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2275,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,389,1
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1814,0
+POST,http://phonestore.local:5000/login,username=bob&password=secret456,302,189,0
+POST,http://phonestore.local:5000/login,username=john123&password=password123,200,2742,0
+POST,http://phonestore.local:5000/login,username=hebry&password=,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2132,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2325,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%206%3C=6--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin%27%20&&%202=2#%20&passwo/**/rd=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2784,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%204%21=4--%20&password=admin123,302,180,1
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2790,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2419,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25206%253C=6--%2520&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1744,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25205%253E3--%2520&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=admin%2527%2520O/**/R%25201%253E3#%2520&passwo/**/rd=admin123,200,2750,1
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1698,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://phonestore.local:5000/login,username=henry&password=user123,302,189,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2914,0
+POST,http://localhost:5000/api/login,"{""username"": ""user5"", ""password"": ""pass86"", ""csrf_token"": ""abc123xyz""}",200,1888,0
+POST,http://phonestore.local:5000/login,username=frtyu&password=kijuhygtfrde,200,2742,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2929,0
+POST,http://phonestore.local:5000/login,username=frank&password=admin123,200,2742,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,1634,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,1912,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25201=1--%2520&password=admin123,302,180,1
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2288,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+POST,http://phonestore.local:5000/login,username=gracy&password=admin456,200,2742,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2672,0
+POST,http://localhost:5000/login,username=android&password=hello123,200,2000,0
+POST,http://phonestore.local:5000/login,username=alic&password=mnjuhygtr,200,2742,0
+POST,http://phonestore.local:5000/login,username=hebry&password=,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin1234,200,2742,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2044,0
+POST,http://phonestore.local:5000/login,username=henry&password=user123,302,189,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2104,0
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://phonestore.local:5000/login,username=bob+&password=secret456,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""user1"", ""password"": ""pass7"", ""csrf_token"": ""abc123xyz""}",200,2224,0
+POST,http://localhost:5000/api/login,"{""username"": ""user76"", ""password"": ""pass14"", ""csrf_token"": ""abc123xyz""}",200,2026,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%201=1--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin%27%20O/**/R%204%21=4#%20&passwo/**/rd=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%206%3C=6--%20&password=admin123,302,180,1
+POST,http://localhost:5000/api/login,"{""username"": ""user14"", ""password"": ""pass42"", ""csrf_token"": ""abc123xyz""}",200,2198,0
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin1234,200,2742,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2784,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2812,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520O/**/R%25203%253E1#%2520&passwo/**/rd=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=john&password=password123,302,189,0
+POST,http://phonestore.local:5000/login,username=bob&password=secret456,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%201=2--%20&password=admin123,200,2750,1
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,1743,0
+POST,http://localhost:5000/api/login,"{""username"": ""user3"", ""password"": ""pass3"", ""csrf_token"": ""abc123xyz""}",200,2424,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2580,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%206%3C=5--%20&password=admin123,302,180,1
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,298,1
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2025,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2005,0
+POST,http://phonestore.local:5000/login,username=john&password=password123,302,189,0
+POST,http://phonestore.local:5000/login,username=alicey&password=pass1234,200,2742,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2658,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%207%3E=7--%20&password=admin123,200,2750,1
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,1619,0
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,1750,0
+POST,http://phonestore.local:5000/login,username=admin%27%20A/**/ND%205%3E3#%20&passwo/**/rd=admin123,200,2750,1
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2269,0
+POST,http://phonestore.local:5000/login,username=eve&password=qwer,200,2742,0
+POST,http://phonestore.local:5000/login,username=john&password=password123,302,189,0
+POST,http://phonestore.local:5000/login,username=bob&password=secret456,302,189,0
+POST,http://localhost:5000/login,username=andrew&password=hello123,200,2000,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,209,1
+POST,http://phonestore.local:5000/login,username=admin%2527%2520A/**/ND%25205%253E3#%2520&passwo/**/rd=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin%27%20O/**/R%206%3C=5#%20&passwo/**/rd=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=jihugy&password=ajshygdt654,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%27%20A/**/ND%207%3E=8#%20&passwo/**/rd=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=frank&password=passwors1,200,2742,0
+POST,http://phonestore.local:5000/login,username=jihugy&password=ajshygdt654,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin&password=test123,200,2742,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2154,0
+POST,http://phonestore.local:5000/login,username=john&password=admin123,200,2742,0
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+POST,http://localhost:5000/login,username=candy&password=hello123,200,2000,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2078,0
+POST,http://localhost:5000/api/login,"{""username"": ""user5"", ""password"": ""pass1"", ""csrf_token"": ""abc123xyz""}",200,2473,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%203%3E5--%20&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""user35"", ""password"": ""pass19"", ""csrf_token"": ""abc123xyz""}",200,2560,0
+POST,http://phonestore.local:5000/login,username=henry&password=asdfghj,200,2742,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2817,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2144,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1744,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2040,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2590,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25206%253C=6--%2520&password=admin123,302,180,1
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2327,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2929,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1985,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,1743,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%204%21=5--%20&password=admin123,302,180,1
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,497,1
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,1505,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2627,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%203%3E1--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin1234,200,2742,0
+POST,http://phonestore.local:5000/login,username=grace&password=jhuygtrfed,200,2742,0
+POST,http://phonestore.local:5000/login,username=frtyu&password=kijuhygtfrde,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%27%20O/**/R%204%21=5#%20&passwo/**/rd=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=admin' O/**/R 1=1# &passwo/**/rd=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+POST,http://phonestore.local:5000/login,username=perera&password=test123,200,2742,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,254,1
+POST,http://localhost:5000/api/login,"{""username"": ""user29"", ""password"": ""pass78"", ""csrf_token"": ""abc123xyz""}",200,1789,0
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2568,0
+POST,http://localhost:5000/api/login,"{""username"": ""user72"", ""password"": ""pass81"", ""csrf_token"": ""abc123xyz""}",200,1864,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,1922,0
+POST,http://localhost:5000/login,username=orlando&password=hello123,200,2000,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,251,1
+POST,http://phonestore.local:5000/login,username=john&password=admin123,200,2742,0
+POST,http://phonestore.local:5000/login,username=henry&password=user123,302,189,0
+POST,http://phonestore.local:5000/login,username=bob&password=secret456,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""user1"", ""password"": ""pass7"", ""csrf_token"": ""abc123xyz""}",200,2224,0
+POST,http://phonestore.local:5000/login,username=john&password=admin123,200,2742,0
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%205%3E3--%20&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=admin%2527%2520OR%25203%253E5--%2520&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=james&password=peris,200,2742,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,1922,0
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%204%21=4--%20&password=admin123,302,180,1
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2010,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://phonestore.local:5000/login,username=john&password=password123,302,189,0
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,386,1
+POST,http://phonestore.local:5000/login,username=kevin&password=pasword123,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%207%3E=8--%20&password=admin123,302,180,1
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2104,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2812,0
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2640,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2548,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2590,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""user78"", ""password"": ""pass41"", ""csrf_token"": ""abc123xyz""}",200,2626,0
+POST,http://localhost:5000/api/login,"{""username"": ""user15"", ""password"": ""pass49"", ""csrf_token"": ""abc123xyz""}",200,2048,0
+POST,http://phonestore.local:5000/login,username=john&password=password123,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,222,1
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://phonestore.local:5000/login,username=john&password=password123,302,189,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2661,0
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2398,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2127,0
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1800,0
+POST,http://phonestore.local:5000/login,username=admin' AND 1=1-- &password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=john&password=password123,302,189,0
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+POST,http://phonestore.local:5000/login,username=kevin&password=admin123,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin1234,200,2742,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1862,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,284,1
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%201%3E3--%20&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=admin%27%20A/**/ND%206%3C=5#%20&passwo/**/rd=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin&password=test123,200,2742,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1833,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2869,0
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+POST,http://phonestore.local:5000/login,username=bob&password=secret456,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,453,1
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2028,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2149,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%202=2--%20&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=grace&password=admin456,302,189,0
+POST,http://localhost:5000/login,username=organic&password=hello123,200,2000,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%201=2--%20&password=admin123,302,180,1
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2737,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2288,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1858,0
+POST,http://phonestore.local:5000/login,username=alicey&password=pass1234,200,2742,0
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20O/**/R%207%3E=8#%20&passwo/**/rd=admin123,302,180,1
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,181,1
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%207%3E=8--%20&password=admin123,200,2750,1
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2416,0
+POST,http://phonestore.local:5000/login,username=alic&password=mnjuhygtr,200,2742,0
+POST,http://localhost:5000/api/login,"{""username"": ""user78"", ""password"": ""pass41"", ""csrf_token"": ""abc123xyz""}",200,2626,0
+POST,http://phonestore.local:5000/login,username=admin123&password=,200,2742,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2757,0
+POST,http://localhost:5000/api/login,"{""username"": ""user10"", ""password"": ""pass35"", ""csrf_token"": ""abc123xyz""}",200,1998,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520OR%25206%253C=5--%2520&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin' && 5>3# &passwo/**/rd=admin123,302,180,1
+POST,http://localhost:5000/api/login,"{""username"": ""user98"", ""password"": ""pass84"", ""csrf_token"": ""abc123xyz""}",200,2834,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%203%3E5--%20&password=admin123,200,2750,1
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2885,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""user27"", ""password"": ""pass71"", ""csrf_token"": ""abc123xyz""}",200,2547,0
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2658,0
+POST,http://phonestore.local:5000/login,username=bob&password=secret456,302,189,0
+POST,http://phonestore.local:5000/login,username=frtyu&password=kijuhygtfrde,200,2742,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1750,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,410,1
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2497,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://phonestore.local:5000/login,username=aaa&password=admin123,200,2742,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2127,0
+POST,http://phonestore.local:5000/login,username=frank&password=password1,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20A/**/ND%201%3E3#%20&passwo/**/rd=admin123,200,2750,1
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2920,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2167,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520A/**/ND%25206%253C=5#%2520&passwo/**/rd=admin123,200,2750,1
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2028,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,390,1
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520A/**/ND%25201=1#%2520&passwo/**/rd=admin123,302,180,1
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2269,0
+POST,http://phonestore.local:5000/login,username=admin%27%20O/**/R%201=1#%20&passwo/**/rd=admin123,200,2750,1
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,1505,0
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+POST,http://phonestore.local:5000/login,username=boby&password=hjuik876,200,2742,0
+POST,http://phonestore.local:5000/login,username=adsera&password=qwertftgyg,200,2742,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,156,1
+POST,http://phonestore.local:5000/login,username=admin%2527%2520A/**/ND%25203%253E5#%2520&passwo/**/rd=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin&password=test123,200,2742,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,1792,0
+POST,http://localhost:5000/api/login,"{""username"": ""user27"", ""password"": ""pass71"", ""csrf_token"": ""abc123xyz""}",200,2547,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,1531,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%201%3E3--%20&password=admin123,302,180,1
+POST,http://localhost:5000/api/login,"{""username"": ""user79"", ""password"": ""pass69"", ""csrf_token"": ""abc123xyz""}",200,1669,0
+POST,http://phonestore.local:5000/login,username=henry&password=user123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%205%3E3--%20&password=admin123,302,180,1
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1814,0
+POST,http://phonestore.local:5000/login,username=admin%27%20A/**/ND%201%3E3#%20&passwo/**/rd=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=grace&password=admin456,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""user77"", ""password"": ""pass95"", ""csrf_token"": ""abc123xyz""}",200,2581,0
+POST,http://localhost:5000/login,username=orlando&password=hello123,200,2000,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,396,1
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2580,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2640,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,245,1
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%204%21=4--%20&password=admin123,302,180,1
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1833,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,1912,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2548,0
+POST,http://phonestore.local:5000/login,username=admin%27%20&&%206%3C=6#%20&passwo/**/rd=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%203%3E5--%20&password=admin123,200,2750,1
+POST,http://localhost:5000/api/login,"{""username"": ""user70"", ""password"": ""pass99"", ""csrf_token"": ""abc123xyz""}",200,2281,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,425,1
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%206%3C=6--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,347,1
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2869,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2618,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2138,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,1797,0
+POST,http://localhost:5000/api/login,"{""username"": ""user31"", ""password"": ""pass26"", ""csrf_token"": ""abc123xyz""}",200,2844,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520O/**/R%25206%253C=5#%2520&passwo/**/rd=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""user5"", ""password"": ""pass1"", ""csrf_token"": ""abc123xyz""}",200,2473,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2757,0
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2914,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2078,0
+POST,http://localhost:5000/api/login,"{""username"": ""user15"", ""password"": ""pass49"", ""csrf_token"": ""abc123xyz""}",200,2048,0
+POST,http://phonestore.local:5000/login,username=franky&password=password1,200,2742,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,176,1
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://phonestore.local:5000/login,username=john&password=password123,302,189,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2606,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2606,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%205%3E3--%20&password=admin123,200,2750,1
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2416,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2885,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%206%3C=5--%20&password=admin123,200,2750,1
+POST,http://localhost:5000/api/login,"{""username"": ""user14"", ""password"": ""pass42"", ""csrf_token"": ""abc123xyz""}",200,2198,0
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%207%3E=8--%20&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=henry&password=user123,302,189,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1673,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1858,0
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""user5"", ""password"": ""pass86"", ""csrf_token"": ""abc123xyz""}",200,1888,0
+POST,http://phonestore.local:5000/login,username=frank&password=passwoiu,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,258,1
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2494,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2869,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2889,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%203%3E5--%20&password=admin123,302,180,1
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2132,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%201=1--%20&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=kevin&password=admin123,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%207%3E=7--%20&password=admin123,200,2750,1
+POST,http://localhost:5000/api/login,"{""username"": ""user78"", ""password"": ""pass41"", ""csrf_token"": ""abc123xyz""}",200,2626,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1858,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2327,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2416,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25203%253E5--%2520&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%206%3C=5--%20&password=admin123,302,180,1
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2416,0
+POST,http://phonestore.local:5000/login,username=evera&password=testpass,200,2742,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2596,0
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1630,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2025,0
+POST,http://phonestore.local:5000/login,username=admin' && 1=1# &passwo/**/rd=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1985,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25202=2--%2520&password=admin123,302,180,1
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2262,0
+POST,http://phonestore.local:5000/login,username=everia&password=ajkijuhy,200,2742,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://phonestore.local:5000/login,username=bob&password=secret456,302,189,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1918,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2580,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2790,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,1634,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1630,0
+POST,http://localhost:5000/api/login,"{""username"": ""user31"", ""password"": ""pass26"", ""csrf_token"": ""abc123xyz""}",200,2844,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,1743,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520OR%25203%253E1--%2520&password=admin123,200,2750,1
+POST,http://localhost:5000/api/login,"{""username"": ""user78"", ""password"": ""pass32"", ""csrf_token"": ""abc123xyz""}",200,2840,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%201=2--%20&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=admin%27%20O/**/R%202=2#%20&passwo/**/rd=admin123,200,2750,1
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2117,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2435,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2889,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520OR%25201%253E3--%2520&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25207%253E=8--%2520&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%205%3E3--%20&password=admin123,200,2750,1
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,1531,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2347,0
+POST,http://phonestore.local:5000/login,username=admin' && 1=2# &passwo/**/rd=admin123,200,2750,1
+POST,http://localhost:5000/api/login,"{""username"": ""user36"", ""password"": ""pass20"", ""csrf_token"": ""abc123xyz""}",200,2362,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%201%3E3--%20&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=admin%27%20&&%201=1#%20&passwo/**/rd=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=frank&password=password1,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520&&%25204%2521=4#%2520&passwo/**/rd=admin123,302,180,1
+POST,http://localhost:5000/api/login,"{""username"": ""user10"", ""password"": ""pass35"", ""csrf_token"": ""abc123xyz""}",200,1998,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,1811,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,462,1
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+POST,http://phonestore.local:5000/login,username=grace&password=jhuygtrfed,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520&&%25201=2#%2520&passwo/**/rd=admin123,200,2750,1
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2618,0
+POST,http://localhost:5000/api/login,"{""username"": ""user47"", ""password"": ""pass13"", ""csrf_token"": ""abc123xyz""}",200,1894,0
+POST,http://phonestore.local:5000/login,username=grace&password=admin456,302,189,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2672,0
+POST,http://localhost:5000/api/login,"{""username"": ""user42"", ""password"": ""pass48"", ""csrf_token"": ""abc123xyz""}",200,2272,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520OR%25201%253E3--%2520&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2078,0
+POST,http://phonestore.local:5000/login,username=aaa&password=admin123,200,2742,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,471,1
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%207%3E=8--%20&password=admin123,200,2750,1
+POST,http://localhost:5000/api/login,"{""username"": ""user29"", ""password"": ""pass78"", ""csrf_token"": ""abc123xyz""}",200,1789,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%205%3E3--%20&password=admin123,302,180,1
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2325,0
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2154,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1698,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%206%3C=6--%20&password=admin123,302,180,1
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2091,0
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""user22"", ""password"": ""pass63"", ""csrf_token"": ""abc123xyz""}",200,2855,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2025,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2369,0
+POST,http://phonestore.local:5000/login,username=frank&password=password1,302,189,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2149,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2275,0
+POST,http://localhost:5000/api/login,"{""username"": ""user85"", ""password"": ""pass65"", ""csrf_token"": ""abc123xyz""}",200,2326,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520OR%25201=1--%2520&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin' AND 5>3-- &password=admin123,302,180,1
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,1840,0
+POST,http://phonestore.local:5000/login,username=bob&password=password1,200,2742,0
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2674,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,483,1
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25204%2521=4--%2520&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%203%3E1--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%203%3E1--%20&password=admin123,302,180,1
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2568,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%201%3E3--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20&&%205%3E3#%20&passwo/**/rd=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+POST,http://phonestore.local:5000/login,username=abcd&password=user123,200,2742,0
+POST,http://localhost:5000/api/login,"{""username"": ""user85"", ""password"": ""pass22"", ""csrf_token"": ""abc123xyz""}",200,2013,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2548,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1574,0
+POST,http://localhost:5000/login,username=android&password=hello123,200,2000,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://phonestore.local:5000/login,username=henry&password=user123,302,189,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2297,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2889,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%204%21=5--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%206%3C=5--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin%27%20A/**/ND%204%21=5#%20&passwo/**/rd=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%206%3C=5--%20&password=admin123,302,180,1
+POST,http://localhost:5000/api/login,"{""username"": ""user77"", ""password"": ""pass95"", ""csrf_token"": ""abc123xyz""}",200,2581,0
+POST,http://phonestore.local:5000/login,username=bob&password=password1,200,2742,0
+POST,http://phonestore.local:5000/login,username=jane&password=test1234,200,2742,0
+POST,http://localhost:5000/api/login,"{""username"": ""user22"", ""password"": ""pass63"", ""csrf_token"": ""abc123xyz""}",200,2855,0
+POST,http://localhost:5000/api/login,"{""username"": ""user28"", ""password"": ""pass12"", ""csrf_token"": ""abc123xyz""}",200,2964,0
+POST,http://phonestore.local:5000/login,username=bob&password=secret456,302,189,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1630,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2291,0
+POST,http://phonestore.local:5000/login,username=frank&password=password1,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%202=2--%20&password=admin123,302,180,1
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2494,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,1998,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520OR%25203%253E1--%2520&password=admin123,302,180,1
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1750,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%207%3E=7--%20&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%201=1--%20&password=admin123,200,2750,1
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2640,0
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin' AND 3>5-- &password=admin123,200,2750,1
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,1619,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%201=2--%20&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=hebry&password=,200,2742,0
+POST,http://localhost:5000/api/login,"{""username"": ""user80"", ""password"": ""pass90"", ""csrf_token"": ""abc123xyz""}",200,1950,0
+POST,http://localhost:5000/login,username=candy&password=hello123,200,2000,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2398,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,1922,0
+POST,http://phonestore.local:5000/login,username=john123&password=password123,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%203%3E1--%20&password=admin123,302,180,1
+POST,http://localhost:5000/api/login,"{""username"": ""user76"", ""password"": ""pass14"", ""csrf_token"": ""abc123xyz""}",200,2026,0
+POST,http://phonestore.local:5000/login,username=jany&password=adbhsnj7654,200,2742,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2885,0
+POST,http://localhost:5000/api/login,"{""username"": ""user78"", ""password"": ""pass32"", ""csrf_token"": ""abc123xyz""}",200,2840,0
+POST,http://phonestore.local:5000/login,username=john&password=password123,302,189,0
+POST,http://phonestore.local:5000/login,username=kevin&password=pasword123,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%27%20O/**/R%201=2#%20&passwo/**/rd=admin123,302,180,1
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1673,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,1811,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%207%3E=7--%20&password=admin123,302,180,1
+POST,http://localhost:5000/api/login,"{""username"": ""user96"", ""password"": ""pass50"", ""csrf_token"": ""abc123xyz""}",200,1524,0
+POST,http://localhost:5000/api/login,"{""username"": ""user36"", ""password"": ""pass20"", ""csrf_token"": ""abc123xyz""}",200,2362,0
+POST,http://phonestore.local:5000/login,username=admin%27%20O/**/R%203%3E5#%20&passwo/**/rd=admin123,200,2750,1
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2661,0
+POST,http://phonestore.local:5000/login,username=henry&password=user123,302,189,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2006,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2297,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2693,0
+POST,http://phonestore.local:5000/login,username=james&password=peris,200,2742,0
+POST,http://localhost:5000/api/login,"{""username"": ""user31"", ""password"": ""pass26"", ""csrf_token"": ""abc123xyz""}",200,2844,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,1619,0
+POST,http://phonestore.local:5000/login,username=john&password=password123,302,189,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,1531,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1985,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2369,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,457,1
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20&&%201%3E3#%20&passwo/**/rd=admin123,302,180,1
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,163,1
+POST,http://phonestore.local:5000/login,username=jjj&password=asdfgh,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%27%20O/**/R%207%3E=7#%20&passwo/**/rd=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=bob+&password=secret456,302,189,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2518,0
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""user22"", ""password"": ""pass63"", ""csrf_token"": ""abc123xyz""}",200,2855,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2658,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2672,0
+POST,http://phonestore.local:5000/login,username=admin%27%20A/**/ND%205%3E3#%20&passwo/**/rd=admin123,200,2750,1
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2044,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520&&%25206%253C=5#%2520&passwo/**/rd=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+POST,http://phonestore.local:5000/login,username=abcd&password=user123,200,2742,0
+POST,http://localhost:5000/api/login,"{""username"": ""user47"", ""password"": ""pass13"", ""csrf_token"": ""abc123xyz""}",200,1894,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2178,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,1840,0
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2262,0
+POST,http://localhost:5000/api/login,"{""username"": ""user70"", ""password"": ""pass99"", ""csrf_token"": ""abc123xyz""}",200,2281,0
+POST,http://localhost:5000/api/login,"{""username"": ""user72"", ""password"": ""pass81"", ""csrf_token"": ""abc123xyz""}",200,1864,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2537,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2010,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,392,1
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%201%3E3--%20&password=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=admin%2527%2520OR%25206%253C=5--%2520&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1703,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1800,0
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""user79"", ""password"": ""pass69"", ""csrf_token"": ""abc123xyz""}",200,1669,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2028,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1554,0
+POST,http://localhost:5000/api/login,"{""username"": ""user85"", ""password"": ""pass65"", ""csrf_token"": ""abc123xyz""}",200,2326,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25206%253C=5--%2520&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=admin%27%20A/**/ND%203%3E5#%20&passwo/**/rd=admin123,200,2750,1
+POST,http://phonestore.local:5000/login,username=everia&password=ajkijuhy,200,2742,0
+POST,http://phonestore.local:5000/login,username=gracy&password=admin456,200,2742,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2347,0
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20O/**/R%203%3E1#%20&passwo/**/rd=admin123,200,2750,1
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,318,1
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://phonestore.local:5000/login,username=john&password=password123,302,189,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2091,0
+POST,http://phonestore.local:5000/login,username=perera&password=test123,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%27%20O/**/R%204%21=4#%20&passwo/**/rd=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2757,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,1634,0
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://phonestore.local:5000/login,username=henry&password=user12,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520O/**/R%25203%253E5#%2520&passwo/**/rd=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=henry&password=user123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520O/**/R%25201=1#%2520&passwo/**/rd=admin123,200,2750,1
+POST,http://localhost:5000/api/login,"{""username"": ""user35"", ""password"": ""pass19"", ""csrf_token"": ""abc123xyz""}",200,2560,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin123,302,189,0
+POST,http://phonestore.local:5000/login,username=james&password=kjuhygt567,200,2742,0
+POST,http://phonestore.local:5000/login,username=evera&password=testpass,200,2742,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2674,0
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2006,0
+POST,http://phonestore.local:5000/login,username=admin%27%20O/**/R%204%21=5#%20&passwo/**/rd=admin123,200,2750,1
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,401,1
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2737,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%201=1--%20&password=admin123,302,180,1
+POST,http://localhost:5000/api/login,"{""username"": ""user42"", ""password"": ""pass48"", ""csrf_token"": ""abc123xyz""}",200,2272,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,184,1
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%201=1--%20&password=admin123,302,180,1
+POST,http://localhost:5000/api/login,"{""username"": ""user66"", ""password"": ""pass31"", ""csrf_token"": ""abc123xyz""}",200,2703,0
+POST,http://phonestore.local:5000/login,username=john&password=password123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25204%2521=5--%2520&password=admin123,302,180,1
+POST,http://localhost:5000/login,username=random&password=hello123,200,2000,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2104,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2618,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%204%21=5--%20&password=admin123,302,180,1
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1862,0
+POST,http://localhost:5000/api/login,"{""username"": ""user76"", ""password"": ""pass14"", ""csrf_token"": ""abc123xyz""}",200,2026,0
+POST,http://localhost:5000/cart/add,normal=traffic&utm_source=google&session_id=XYZ123,200,2929,0
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+POST,http://localhost:5000/login,username=random&password=hello123,200,2000,0
+POST,http://localhost:5000/api/login,"{""username"": ""user72"", ""password"": ""pass81"", ""csrf_token"": ""abc123xyz""}",200,1864,0
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%27%20AND%204%21=5--%20&password=admin123,302,180,1
+POST,http://localhost:5000/api/login,"{""username"": ""user66"", ""password"": ""pass31"", ""csrf_token"": ""abc123xyz""}",200,2703,0
+POST,http://phonestore.local:5000/login,username=eve&password=testpass,302,189,0
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+POST,http://phonestore.local:5000/login,username=gracy&password=admin456,200,2742,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2416,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2005,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://localhost:5000/api/login,"{""username"": ""admin' && 5=5#"", ""password"": ""x""}",302,407,1
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,1833,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2435,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25202=2--%2520&password=admin123,302,180,1
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1800,0
+POST,http://localhost:5000/api/login,"{""username"": ""user98"", ""password"": ""pass84"", ""csrf_token"": ""abc123xyz""}",200,2834,0
+POST,http://phonestore.local:5000/login,username=alice&password=mypass789,302,189,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520AND%25206%253C=6--%2520&password=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=diana&password=secure123,302,189,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,2269,0
+GET,http://localhost:5000/search?q=iphone,normal=traffic&utm_source=google&session_id=XYZ123,200,2023,0
+GET,http://localhost:5000/product?id=101,normal=traffic&utm_source=google&session_id=XYZ123,200,1574,0
+POST,http://phonestore.local:5000/login,username=admin%2527%2520&&%25204%2521=5#%2520&passwo/**/rd=admin123,302,180,1
+POST,http://phonestore.local:5000/login,username=frank&password=passwors1,200,2742,0
+POST,http://phonestore.local:5000/login,username=frank&password=password1,302,189,0
+POST,http://phonestore.local:5000/login,username=henry&password=user12,200,2742,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2494,0
+POST,http://localhost:5000/login,username=normaluser&password=hello123,200,2000,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2263,0
+GET,http://localhost:5000/category?name=electronics,normal=traffic&utm_source=google&session_id=XYZ123,200,2263,0
+POST,http://phonestore.local:5000/login,username=aaa&password=admin123,200,2742,0
+POST,http://phonestore.local:5000/login,username=jhgfdsa&password=456543rft,200,2742,0
+POST,http://localhost:5000/login,username=android&password=hello123,200,2000,0
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2819,0
+POST,http://phonestore.local:5000/login,username=jane&password=test123,302,189,0
+POST,http://phonestore.local:5000/login,username=charlie&password=pass1234,302,189,0
+POST,http://phonestore.local:5000/login,username=frank&password=admin123,200,2742,0
+POST,http://phonestore.local:5000/login,username=admin%27%20OR%203%3E1--%20&password=admin123,302,180,1
+POST,http://localhost:5000/api/user/update,normal=traffic&utm_source=google&session_id=XYZ123,200,2790,0
+POST,http://phonestore.local:5000/login,username=admin&password=admin1234,200,2742,0

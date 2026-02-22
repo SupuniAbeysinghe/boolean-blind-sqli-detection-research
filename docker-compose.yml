@@ -1,0 +1,31 @@
+version: "3.9"
+
+services:
+  phonestore-db:
+    image: mysql:5.7
+    container_name: phonestore-db
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: phonestore
+      MYSQL_USER: phonestore_user
+      MYSQL_PASSWORD: phonestore_pass
+    ports:
+      - "3306:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./init_db.sql:/docker-entrypoint-initdb.d/init_db.sql
+
+  phonestore-app:
+    build: .
+    container_name: phonestore-app
+    restart: always
+    depends_on:
+      - phonestore-db
+    ports:
+      - "5000:5000"
+    environment:
+      FLASK_ENV: development
+
+volumes:
+  db_data:

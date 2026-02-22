@@ -1,0 +1,12 @@
+admin' AND 'a'='a'-- 
+admin' AND 'a'='b'-- 
+admin' AND 'x'='x'-- 
+admin' AND 'x'='y'-- 
+admin' AND 'test'='test'-- 
+admin' AND 'test'='fail'-- 
+admin' AND '1'='1'-- 
+admin' AND '1'='2'-- 
+admin' AND 'abc'='abc'-- 
+admin' AND 'abc'='def'-- 
+admin' AND 'true'='true'-- 
+admin' AND 'true'='false'-- 

